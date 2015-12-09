@@ -1,6 +1,4 @@
-#Blue Print
-
-##Dependency modules.
+###Dependency modules.
 * python2.7  
 * pyqt4  
 * pyopengl 3.1  
@@ -10,7 +8,7 @@
 * pyopencl 2015.2
 * pycuda 2015.1
 
-##Feature
+###Feature
 * import .blend, .obj, .fbx
 * shader
 * opengl 4
@@ -18,7 +16,7 @@
 * sound
 * qt ui
 
-##Goal 1
+###Goal 1
 * basic ui
 * import obj
 * transform gizmo
