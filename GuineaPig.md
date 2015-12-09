@@ -28,6 +28,6 @@ Welcome to the GuineaPig wiki!
 
 ###Sub Project
 * PBR Painter
-* * Need diffuse, specular, normal textures
-* * We can directly painting the "Metallic, Smoothness, Roughness" value on 3D model.
-* * We can directly painting the Preset. (ex : Mud, Grass, Brick, Wood etc..)
+    * Need diffuse, specular, normal textures
+    * We can directly painting the "Metallic, Smoothness, Roughness" value on 3D model.
+    * We can directly painting the Preset. (ex : Mud, Grass, Brick, Wood etc..)
