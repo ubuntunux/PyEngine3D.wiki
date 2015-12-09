@@ -2,8 +2,8 @@
 
 ##Dependency modules.
 
-python2.7
-pyqt4
+python2.7  
+pyqt4  
 pyopengl 3.1
 pyopengl_accelerate 3.1
 opengl_context
