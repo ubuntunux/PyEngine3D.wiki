@@ -4,7 +4,7 @@ Welcome to the GuineaPig wiki!
 * Opensource 3D engine write in python
 
 ###Dependency modules.
-* python2.7  
+* python2.7.6
 * pyqt4  
 * pyopengl 3.1  
 * pyopengl_accelerate 3.1  
@@ -12,6 +12,7 @@ Welcome to the GuineaPig wiki!
 * numpy 1.10  
 * pyopencl 2015.2
 * pycuda 2015.1
+* pyautogui 0.9.31
 
 ###Feature
 * import .blend, .obj, .fbx
