@@ -24,11 +24,12 @@ Welcome to the GuineaPig wiki!
 
 ###Goal 1
 * basic ui
+* Object Manager
 * import obj
+* obj drag
+* object list
 * default shader
 * main loop
-* object list
-* obj drag
 * save environment
 * load environment
 * add primitive
