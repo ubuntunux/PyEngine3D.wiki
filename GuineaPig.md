@@ -25,4 +25,11 @@ Welcome to the GuineaPig wiki!
 ###Goal 1
 * basic ui
 * import obj
+* default shader
+* main loop
+* object list
+* obj drag
+* save environment
+* load environment
+* add primitive
 * transform gizmo
