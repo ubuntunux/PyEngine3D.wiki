@@ -23,8 +23,8 @@ Welcome to the GuineaPig wiki!
 - [ ] transform gizmo
 - [ ] load obj file
 - [ ] draw mode change
-  - [ ] soled, wire
-- [x] object info window
+- [ ] soled, wire
+- [ ] object info window
   - translate, rotation, scale
   - matrix
   - quaternion
