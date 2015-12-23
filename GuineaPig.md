@@ -23,9 +23,9 @@ Welcome to the GuineaPig wiki!
 - [ ] delete primitive button
 - [ ] transform gizmo
 - [ ] load obj file
-- [ ] draw mode changedbhoo
-dh  
-  
+- [ ] draw mode change
+- [ ] object info window  
+  kdjfjjf
   - translate, rotation, scale
   - matrix
   - quaternion
