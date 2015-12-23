@@ -23,8 +23,8 @@ Welcome to the GuineaPig wiki!
 - [ ] delete primitive button
 - [ ] transform gizmo
 - [ ] load obj file
-- [ ] draw mode change
-- [ ] object info window  
+- [ ] draw mode changedbhoo
+dh  
   
   - translate, rotation, scale
   - matrix
