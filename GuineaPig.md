@@ -21,12 +21,12 @@ Welcome to the GuineaPig wiki!
 - [ ] add primitive button
 - [ ] delete primitive button
 - [ ] transform gizmo
- - [ ] load obj file
- - [ ] draw mode change
- - [ ] object info window  
-  - [ ] translate, rotation, scale
-  - [ ] matrix
-  - [ ] quaternion
+- [ ] load obj file
+- [ ] draw mode change
+- [ ] object info window  
+  - translate, rotation, scale
+  - matrix
+  - quaternion
 
 #### Object Module
  - [ ] import obj
