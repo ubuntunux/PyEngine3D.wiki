@@ -17,14 +17,14 @@ Welcome to the GuineaPig wiki!
 ### Featres
 ----
 #### UI
-* ui
 - [ ] object list
 - [ ] add primitive button
 - [ ] delete primitive button
 - [ ] transform gizmo
 - [ ] load obj file
 - [ ] draw mode change
-- [v] object info window
+  - [ ] soled, wire
+- [x] object info window
   - translate, rotation, scale
   - matrix
   - quaternion
