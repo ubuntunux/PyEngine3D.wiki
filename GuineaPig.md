@@ -24,8 +24,7 @@ Welcome to the GuineaPig wiki!
 - [ ] transform gizmo
 - [ ] load obj file
 - [ ] draw mode change
-- [ ] object info window  
-  kdjfjjf
+- [o] object info window
   - translate, rotation, scale
   - matrix
   - quaternion
