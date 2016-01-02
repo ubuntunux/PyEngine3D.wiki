@@ -4,11 +4,13 @@ Welcome to the GuineaPig wiki!
 * Opensource 3D engine write in python
 
 ## Dependency modules.
- - python2.7.6
+ - python 3.5.1
+ - Anaconda3-2.4.1 ( https://www.continuum.io/downloads )
+ - accelerate 2.0 ( anaconda accelerate library )
+ - PIL 1.1.7
  - pyqt4
  - pyopengl 3.1
  - pyopengl_accelerate 3.1
- - opengl_context
  - numpy 1.10
  - pyopencl 2015.2
  - pycuda 2015.1
