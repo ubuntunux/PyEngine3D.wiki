@@ -26,7 +26,7 @@ Welcome to the GuineaPig wiki!
 ### TODO
 #### UI
 - [ ] object list
-- [o] add primitive button
+- [v] add primitive button
 - [ ] delete primitive button
 - [ ] transform gizmo
 - [ ] load obj file
