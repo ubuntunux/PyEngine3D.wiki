@@ -17,8 +17,12 @@ Welcome to the GuineaPig wiki!
  - pycuda 2015.1
  - pyautogui 0.9.31
 
-### Featres
+### Current Issue
 ----
+ - Split OpenGLWindow and QTWidget
+ - Using glutinit
+----
+### TODO
 #### UI
 - [ ] object list
 - [ ] add primitive button
@@ -26,7 +30,7 @@ Welcome to the GuineaPig wiki!
 - [ ] transform gizmo
 - [ ] load obj file
 - [ ] draw mode change
-- [ ] soled, wire
+- [ ] solidd, wire
 - [ ] object info window
   - translate, rotation, scale
   - matrix
