@@ -21,6 +21,7 @@ Welcome to the GuineaPig wiki!
 ----
  - Split OpenGLWindow and QTWidget
  - Using glutinit
+
 ----
 ### TODO
 #### UI
