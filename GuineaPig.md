@@ -16,6 +16,7 @@ Welcome to the GuineaPig wiki!
  - pyopencl 2015.2
  - pycuda 2015.1
  - pyautogui 0.9.31
+ - python3-xlib-0.15.tar.gz ( install 하기전에 2to3 변환 필요 )
 
 ### Current Issue
 ----
