@@ -9,15 +9,13 @@ Welcome to the GuineaPig wiki!
  - accelerate 2.0 ( anaconda accelerate library )
  - numpy 1.10.4
  - numba 0.23.1
- - PIL 1.1.7 (pillow)
+ - pillow (3.1.1)
  - pyqt4
  - pyopengl 3.1
  - pyopengl_accelerate 3.1
- - pyopencl 2015.2
- - pycuda 2015.1
- - pyautogui 0.9.31
- - python3-xlib-0.15.tar.gz ( install 하기전에 2to3 변환 필요 )
-
+ - freetype 2.5.5
+ - libpng 1.6.17
+ - pysdl2 0.9.3
 ### Current Issue
 ----
  - Split OpenGLWindow and QTWidget
