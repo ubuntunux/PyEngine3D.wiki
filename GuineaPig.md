@@ -16,6 +16,8 @@ Welcome to the GuineaPig wiki!
  - freetype 2.5.5
  - libpng 1.6.17
  - pysdl2 0.9.3
+
+
 ### Current Issue
 ----
  - Split OpenGLWindow and QTWidget
