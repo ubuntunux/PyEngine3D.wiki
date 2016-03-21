@@ -3,6 +3,8 @@ Welcome to the GuineaPig wiki!
 ### What is GuineaPig
 * Opensource 3D engine write in python
 
+* Check smiliar project - http://glumpy.github.io/
+
 ## Dependency modules.
  - python 3.5.1
  - Anaconda3-2.4.1 ( https://www.continuum.io/downloads )
