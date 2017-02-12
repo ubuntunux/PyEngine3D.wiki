@@ -7,7 +7,6 @@
     - Scalar, Vector, Texture2D component variables
     - Fragement & Vertex shader
     - Material
-
 - instancing
 - profiler
 - View Mode
