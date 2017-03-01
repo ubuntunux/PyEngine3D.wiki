@@ -14,5 +14,4 @@
 - Resource Create, Delete, Regist, Release System
 - Object Data
 - Skinning object
-- Actor Struct
 - Scene Manager
