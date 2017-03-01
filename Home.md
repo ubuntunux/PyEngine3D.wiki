@@ -1,13 +1,10 @@
 - Shader Cache Object
     - Shader + Material Template = Shader Cache
-- Material System
-    - Be created from material template system
-    - UniformBuffer Components
-    - Progam
-- Material Instance
-    - Scalar, Vector, Texture2D component variables
-    - Fragement & Vertex shader
-    - Material
+- Actor system
+    - static mesh
+    - skeletal mesh
+    - foliage
+    - camera, light
 - instancing
 - profiler
 - View Mode
