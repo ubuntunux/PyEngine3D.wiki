@@ -1,10 +1,14 @@
-- Shader Cache Object
-    - Shader + Material Template = Shader Cache
+- Object Data
+    - Material Instance
+    - mesh
+    - transform 
 - Actor system
     - static mesh
     - skeletal mesh
     - foliage
     - camera, light
+- Shader Cache Object
+    - Shader + Material Template = Shader Cache
 - instancing
 - profiler
 - View Mode
@@ -12,6 +16,5 @@
 - Resource Reload System
 - Import .blend File
 - Resource Create, Delete, Regist, Release System
-- Object Data
 - Skinning object
 - Scene Manager
