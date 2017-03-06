@@ -1,5 +1,4 @@
 - Quaternion
-    - convert matrix
     - spherical linear interpolation
 - Object Data
     - Material Instance
