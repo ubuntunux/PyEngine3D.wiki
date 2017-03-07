@@ -1,5 +1,3 @@
-- Quaternion
-    - spherical linear interpolation
 - Object Data
     - Material Instance
     - mesh
