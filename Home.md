@@ -12,12 +12,18 @@
 
 - Scene Manager
     - Create scene objects in runtime. ( camera, light, staticmesh, ...)
+    - Scene shader constants
 
 - Utility
     - Math
     - Transform
     - Log
     - ...
+
+- Primitive
+    - Basic primitive ( quad, triangle, ... )
+    - Mesh
+    - Mesh shader constants
 
 - Object
     - Camera
