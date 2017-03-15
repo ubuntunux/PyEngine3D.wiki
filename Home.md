@@ -1,20 +1,7 @@
-- Object Data
-    - Material Instance
-    - mesh
-    - transform 
-- Actor system
-    - static mesh
-    - skeletal mesh
-    - foliage
-    - camera, light
-- Shader Cache Object
-    - Shader + Material Template = Shader Cache
-- instancing
-- profiler
-- View Mode
-- Particle System
-- Resource Reload System
-- Import .blend File
-- Resource Create, Delete, Regist, Release System
-- Skinning object
-- Scene Manager
+- Material System
+    - Material Instance ( Uniform Datas )
+        - Material Template ( Source Code )
+        - Fragment Shader
+        - Vertex Shader
+    - Final Shader Code = Shader + Material Template
+    - Runtime uniform data binding : Final Shader Code + Material Instance
