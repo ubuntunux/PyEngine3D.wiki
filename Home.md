@@ -1,11 +1,4 @@
-- Material System
-    - Material Instance ( Uniform Datas )
-        - Material Template ( Source Code )
-        - Fragment Shader
-        - Vertex Shader
-    - Final Shader Code = Shader + Material Template
-    - Runtime uniform data binding : Final Shader Code + Material Instance
-
+## Structure
 - Core Manager
     - manage other managers
     - keyboard/mouse input
@@ -25,3 +18,12 @@
     - Transform
     - Log
     - ...
+
+## Features
+- Material System
+    - Material Instance ( Uniform Datas )
+        - Material Template ( Source Code )
+        - Fragment Shader
+        - Vertex Shader
+    - Final Shader Code = Shader + Material Template
+    - Runtime uniform data binding : Final Shader Code + Material Instance
