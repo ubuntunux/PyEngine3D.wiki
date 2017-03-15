@@ -1,4 +1,5 @@
 ## Structure
+### Managers
 - Core Manager
     - manage other managers
     - keyboard/mouse input
@@ -18,8 +19,15 @@
     - Transform
     - Log
     - ...
-
-## Features
+### System
+- Camera
+    - Transform Object
+- Light
+    - Transform Object
+- StaticMesh
+    - Mesh
+    - Material Instance
+    - Transform Object
 - Material System
     - Material Instance ( Uniform Datas )
         - Material Template ( Source Code )
