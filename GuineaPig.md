@@ -1,3 +1,6 @@
+## What is GuineaPig?
+Opensource Opengl 3D engine was written in python.
+
 ## Structure
 - Core Manager
     - manage other managers
