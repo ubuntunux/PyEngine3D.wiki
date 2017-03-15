@@ -30,9 +30,9 @@
         - Transform Object
 
 - Material System
-    - Material Instance ( Uniform Datas )
-        - Material Template ( Source Code )
-        - Fragment Shader
-        - Vertex Shader
+    - Material Instance (.matinst)
+        - Material Template (.mat)
+        - Fragment Shader (.frag)
+        - Vertex Shader (.vert)
     - Final Shader Code = Shader + Material Template
     - Runtime uniform data binding : Final Shader Code + Material Instance
