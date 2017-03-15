@@ -5,3 +5,23 @@
         - Vertex Shader
     - Final Shader Code = Shader + Material Template
     - Runtime uniform data binding : Final Shader Code + Material Instance
+
+- Core Manager
+    - manage other managers
+    - keyboard/mouse input
+    - communication with GUI tool
+
+- Resource Manager
+    - Load/Save resources ( texture, shader, mesh, material, ... )
+
+- Renderer
+    - Control render pipeline
+
+- Scene Manager
+    - Create scene objects in runtime. ( camera, light, staticmesh, ...)
+
+- Utility
+    - Math
+    - Transform
+    - Log
+    - ...
