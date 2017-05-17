@@ -1,4 +1,4 @@
-## What is GuineaPig?
+## What is PyEngine3D?
 Opensource Opengl 3D engine was written in python.
 
 ## Structure
