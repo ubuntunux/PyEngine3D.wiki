@@ -3,47 +3,66 @@
 ## What is PyEngine3D?
 Opensource Opengl 3D engine was written in python.
 
-## Structure
-- Core Manager
-    - manage other managers
-    - keyboard/mouse input
-    - communication with GUI tool
+## Render order
+1. blend mode ( solid / translucent )
+2. kind of actor ( sky, bg, character, paticle, fog, postprocess)
+3. program, material instance
+4. geometry
 
-- Resource Manager
-    - Load/Save resources ( texture, shader, mesh, material, ... )
 
-- Renderer
-    - Control render pipeline
+렌더링
+set render state ( blend mode, depth stencil enable/disable )
+use program
+material variable bind
+model matrix bind
+scene constant bind
+skeleton bone matrices
+vertex buffer bind
+position
+normal
+bone index, weight
+draw element
 
-- Scene Manager
-    - Create scene objects in runtime. ( camera, light, staticmesh, ...)
-    - Scene shader constants
 
-- Utility
-    - Math
-    - Transform
-    - Log
-    - ...
+Material Instance
+material (program)
+uniform material variables
+blend mode
 
-- Primitive
-    - Basic primitive ( quad, triangle, ... )
-    - Mesh
-    - Mesh shader constants
 
-- Object
-    - Camera
-        - Transform Object
-    - Light
-        - Transform Object
-    - StaticMesh
-        - Mesh
-        - Material Instance
-        - Transform Object
+Geometry
+vertex buffer
+material instance
+parent object
+parent mesh
 
-- Material System
-    - Material Instance (.matinst)
-        - Material Template (.mat)
-        - Fragment Shader (.frag)
-        - Vertex Shader (.vert)
-    - Final Shader Code = Shader + Material Template
-    - Runtime uniform data binding : Final Shader Code + Material Instance
+
+MeshInstance
+parent mesh
+geometry list
+
+
+Mesh
+geometry list
+build geometry
+
+
+Object
+uniform model matrix
+mesh
+skeleton
+animations
+
+
+Skeleton
+bone list
+bind pose bone matrix
+root matrix
+
+
+Animation
+bone list
+animation matrix
+
+
+Scene
